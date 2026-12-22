@@ -1,5 +1,3 @@
-# Architecture
-
 This page describes the internal design, package layout, and request lifecycle of **Custom-Http-Server**.
 
 ## Package Structure
